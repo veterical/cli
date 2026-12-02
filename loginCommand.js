@@ -1,6 +1,7 @@
 /* Copyright 2025 Veterical LLC */
 import loginCommand from '@monorepool/agentfirst/loginCommand.js'
 
+import brand from './brand.js'
 import __module1 from './constants.js'
 import getApiUrl from './getApiUrl.js'
 import packageJson from './package.json' with { type: 'json' }
@@ -43,6 +44,7 @@ async function verify() {
 // browser.
 export default () =>
   loginCommand({
+    ...brand,
     binaryName,
     appUrl,
     getApiUrl,

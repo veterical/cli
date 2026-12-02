@@ -1,10 +1,13 @@
 {
   "name": "veterical",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "private": false,
   "description": "Veterical CLI — manage the clients, patients, appointments, invoices, payments and vaccinations of your veterinary clinic from the terminal",
   "license": "Apache-2.0",
-  "repository": "github:veterical/cli",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/veterical/cli.git"
+  },
   "homepage": "https://www.veterical.com/",
   "author": "Veterical",
   "type": "module",
@@ -17,7 +20,7 @@
   },
   "main": "./dist/index.js",
   "bin": {
-    "veterical": "./bin/veterical.js"
+    "veterical": "bin/veterical.js"
   },
   "engines": {
     "node": ">=18.0.0"
